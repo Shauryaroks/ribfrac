@@ -1,0 +1,19 @@
+# Stage 2 shared settings; experiment files set `base: stage2_base.yaml` and override keys.
+dataset_config: configs/dataset.yaml
+crops_dir: data/processed/stage2_crops80
+seed: 42
+crop_px: 64              # mm at 1 mm/px, cropped from the 80 px extraction (random in train, centre in eval)
+img_size: 224            # backbone input (bilinear upsample on GPU); E7 ablates this
+pretrained: true
+batch_size: 32
+workers: 4
+samples_per_epoch: 16000 # drawn 50/50 fracture vs not (WeightedRandomSampler)
+epochs: 30
+lr: 3.0e-4
+weight_decay: 0.05
+warmup_frac: 0.05
+grad_clip: 1.0
+amp: true
+type_loss_weight: 1.0
+cls_thresh: 0.5          # candidates with p_fracture below this get no type (code -1) in the official csv
+early_stop_patience: 8

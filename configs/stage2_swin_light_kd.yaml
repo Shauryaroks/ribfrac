@@ -1,0 +1,7 @@
+# E5: E4 student + knowledge distillation from the fine-tuned E3 Swin-Tiny teacher.
+base: stage2_swin_light.yaml
+out_dir: experiments/E5_swin_light_kd
+distill:
+  teacher_config: configs/stage2_swin_tiny.yaml
+  alpha: 0.5   # loss = (1 - alpha) * hard loss + alpha * KD loss
+  T: 2.0

@@ -1,0 +1,4 @@
+dataset_config: configs/dataset.yaml
+stage1_exp: experiments/stage1_unet
+out_dir: data/processed/stage2_crops80
+extract_px: 80   # 80 mm at 1 mm/px; training takes random 64 px crops (shift augmentation), eval the centre 64

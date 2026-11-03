@@ -1,0 +1,15 @@
+--extra-index-url https://download.pytorch.org/whl/cu128
+torch
+monai
+timm
+SimpleITK
+numpy
+pandas
+scikit-learn
+matplotlib
+tensorboard
+pyyaml
+pytest
+scikit-image
+tqdm
+nibabel

@@ -1,0 +1,8 @@
+# E4: lightweight Swin, no distillation. Depth-reduced Swin-Tiny: stages 1-2 unchanged, stage 3 keeps its
+# first 2 of 6 blocks, stage 4 dropped (it alone holds ~14 M params). 5.05 M params; init from ImageNet Swin-T.
+base: stage2_base.yaml
+model: swin_tiny_patch4_window7_224
+init_from: swin_tiny_patch4_window7_224.ms_in1k
+model_kwargs: {depths: [2, 2, 2], num_heads: [3, 6, 12]}
+out_dir: experiments/E4_swin_light
+batch_size: 64

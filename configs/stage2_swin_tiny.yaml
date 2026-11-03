@@ -1,0 +1,5 @@
+# E3: Swin-Tiny baseline (same recipe as E1; only the backbone changes)
+base: stage2_base.yaml
+model: swin_tiny_patch4_window7_224.ms_in1k
+out_dir: experiments/E3_swin_tiny
+batch_size: 64

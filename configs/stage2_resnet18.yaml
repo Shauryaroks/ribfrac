@@ -1,0 +1,5 @@
+# E1: CNN baseline
+base: stage2_base.yaml
+model: resnet18.a1_in1k
+out_dir: experiments/E1_resnet18
+batch_size: 64

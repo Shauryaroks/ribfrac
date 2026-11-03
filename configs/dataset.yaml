@@ -1,0 +1,12 @@
+raw_dir: data/raw/Part1
+info_csv: data/raw/ribfrac-train-info-1.csv
+results_dir: results/data_check
+processed_dir: data/processed/spacing1mm
+# Resampling target (x, y, z) in mm. Native: 0.56-0.98 in-plane, 0.625-1.25 slice.
+target_spacing_xyz: [1.0, 1.0, 1.0]
+workers: 4  # RAM-bound: ~1.5 GB per worker for the largest scans
+# HU window applied at load time (bone window)
+hu_window: [-200, 1000]
+# Patient-level split of the 300 Part1 scans (official val/test not available locally).
+split: {train: 240, val: 30, test: 30, seed: 42}
+class_names: {1: displaced, 2: nondisplaced, 3: buckle, 4: segmental, -1: ignore}
