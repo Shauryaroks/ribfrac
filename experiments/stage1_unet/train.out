@@ -1,0 +1,72 @@
+params: 0.60 M  device: cuda  amp: True
+ep 0 loss/train=1.1524 loss/val=0.9402 dice/val=0.0000 lr=0.0010 gpu_peak_GB=0.1015 116s *
+ep 1 loss/train=0.9103 loss/val=0.8787 dice/val=0.0000 lr=0.0010 gpu_peak_GB=0.1078 115s
+ep 2 loss/train=0.8781 loss/val=0.8556 dice/val=0.0000 lr=0.0010 gpu_peak_GB=0.1078 116s
+ep 3 loss/train=0.8543 loss/val=0.8274 dice/val=0.4845 lr=0.0010 gpu_peak_GB=0.1078 116s *
+ep 4 loss/train=0.8415 loss/val=0.8172 dice/val=0.5267 lr=0.0010 gpu_peak_GB=0.1078 114s *
+ep 5 loss/train=0.8148 loss/val=0.7884 dice/val=0.5580 lr=0.0010 gpu_peak_GB=0.1078 115s *
+ep 6 loss/train=0.7964 loss/val=0.7768 dice/val=0.5584 lr=0.0010 gpu_peak_GB=0.1078 117s *
+ep 7 loss/train=0.7738 loss/val=0.7601 dice/val=0.6258 lr=0.0010 gpu_peak_GB=0.1078 118s *
+ep 8 loss/train=0.7597 loss/val=0.7380 dice/val=0.6384 lr=0.0010 gpu_peak_GB=0.1078 115s *
+ep 9 loss/train=0.7540 loss/val=0.7368 dice/val=0.6480 lr=0.0010 gpu_peak_GB=0.1078 116s *
+ep 10 loss/train=0.7425 loss/val=0.7213 dice/val=0.6525 lr=0.0010 gpu_peak_GB=0.1078 117s *
+ep 11 loss/train=0.7353 loss/val=0.7176 dice/val=0.6580 lr=0.0010 gpu_peak_GB=0.1078 119s *
+ep 12 loss/train=0.7177 loss/val=0.7085 dice/val=0.6783 lr=0.0010 gpu_peak_GB=0.1078 118s *
+ep 13 loss/train=0.7130 loss/val=0.7045 dice/val=0.6783 lr=0.0010 gpu_peak_GB=0.1078 116s *
+ep 14 loss/train=0.7010 loss/val=0.7021 dice/val=0.6768 lr=0.0010 gpu_peak_GB=0.1078 117s
+ep 15 loss/train=0.7199 loss/val=0.6975 dice/val=0.6889 lr=0.0009 gpu_peak_GB=0.1078 118s *
+ep 16 loss/train=0.6918 loss/val=0.6960 dice/val=0.6585 lr=0.0009 gpu_peak_GB=0.1078 115s
+ep 17 loss/train=0.7065 loss/val=0.6829 dice/val=0.6862 lr=0.0009 gpu_peak_GB=0.1078 116s
+ep 18 loss/train=0.6923 loss/val=0.6877 dice/val=0.6884 lr=0.0009 gpu_peak_GB=0.1078 116s
+ep 19 loss/train=0.6950 loss/val=0.6867 dice/val=0.7047 lr=0.0009 gpu_peak_GB=0.1078 116s *
+ep 20 loss/train=0.6744 loss/val=0.6814 dice/val=0.6994 lr=0.0009 gpu_peak_GB=0.1078 113s
+ep 21 loss/train=0.6905 loss/val=0.6991 dice/val=0.6922 lr=0.0009 gpu_peak_GB=0.1078 117s
+ep 22 loss/train=0.6897 loss/val=0.6820 dice/val=0.6883 lr=0.0009 gpu_peak_GB=0.1078 115s
+ep 23 loss/train=0.6717 loss/val=0.6995 dice/val=0.7106 lr=0.0009 gpu_peak_GB=0.1078 117s *
+ep 24 loss/train=0.6795 loss/val=0.6874 dice/val=0.6961 lr=0.0009 gpu_peak_GB=0.1078 119s
+ep 25 loss/train=0.6682 loss/val=0.6762 dice/val=0.7174 lr=0.0009 gpu_peak_GB=0.1078 118s *
+ep 26 loss/train=0.6542 loss/val=0.6823 dice/val=0.6775 lr=0.0008 gpu_peak_GB=0.1078 114s
+ep 27 loss/train=0.6693 loss/val=0.6738 dice/val=0.7102 lr=0.0008 gpu_peak_GB=0.1078 119s
+ep 28 loss/train=0.6689 loss/val=0.6794 dice/val=0.7187 lr=0.0008 gpu_peak_GB=0.1078 121s *
+ep 29 loss/train=0.6708 loss/val=0.6712 dice/val=0.7242 lr=0.0008 gpu_peak_GB=0.1078 121s *
+ep 30 loss/train=0.6670 loss/val=0.6752 dice/val=0.7028 lr=0.0008 gpu_peak_GB=0.1078 121s
+ep 31 loss/train=0.6692 loss/val=0.6759 dice/val=0.7165 lr=0.0008 gpu_peak_GB=0.1078 122s
+ep 32 loss/train=0.6641 loss/val=0.6790 dice/val=0.6963 lr=0.0008 gpu_peak_GB=0.1078 126s
+ep 33 loss/train=0.6517 loss/val=0.6750 dice/val=0.7213 lr=0.0008 gpu_peak_GB=0.1078 132s
+ep 34 loss/train=0.6504 loss/val=0.6702 dice/val=0.7262 lr=0.0007 gpu_peak_GB=0.1078 125s *
+ep 35 loss/train=0.6504 loss/val=0.6683 dice/val=0.7252 lr=0.0007 gpu_peak_GB=0.1078 127s
+ep 36 loss/train=0.6575 loss/val=0.6803 dice/val=0.7102 lr=0.0007 gpu_peak_GB=0.1078 134s
+ep 37 loss/train=0.6418 loss/val=0.6658 dice/val=0.7275 lr=0.0007 gpu_peak_GB=0.1078 141s *
+ep 38 loss/train=0.6586 loss/val=0.6668 dice/val=0.7355 lr=0.0007 gpu_peak_GB=0.1078 141s *
+ep 39 loss/train=0.6474 loss/val=0.6684 dice/val=0.7353 lr=0.0007 gpu_peak_GB=0.1078 135s
+ep 40 loss/train=0.6481 loss/val=0.6631 dice/val=0.7318 lr=0.0007 gpu_peak_GB=0.1078 122s
+ep 41 loss/train=0.6565 loss/val=0.6617 dice/val=0.7412 lr=0.0006 gpu_peak_GB=0.1078 120s *
+ep 42 loss/train=0.6470 loss/val=0.6619 dice/val=0.7338 lr=0.0006 gpu_peak_GB=0.1078 123s
+ep 43 loss/train=0.6364 loss/val=0.6639 dice/val=0.7308 lr=0.0006 gpu_peak_GB=0.1078 122s
+ep 44 loss/train=0.6555 loss/val=0.6626 dice/val=0.7325 lr=0.0006 gpu_peak_GB=0.1078 123s
+ep 45 loss/train=0.6330 loss/val=0.6601 dice/val=0.7380 lr=0.0006 gpu_peak_GB=0.1078 120s
+ep 46 loss/train=0.6332 loss/val=0.6658 dice/val=0.7315 lr=0.0006 gpu_peak_GB=0.1078 122s
+ep 47 loss/train=0.6449 loss/val=0.6755 dice/val=0.7314 lr=0.0005 gpu_peak_GB=0.1078 121s
+ep 48 loss/train=0.6440 loss/val=0.6670 dice/val=0.7150 lr=0.0005 gpu_peak_GB=0.1078 124s
+ep 49 loss/train=0.6459 loss/val=0.6620 dice/val=0.7383 lr=0.0005 gpu_peak_GB=0.1078 121s
+ep 50 loss/train=0.6258 loss/val=0.6557 dice/val=0.7498 lr=0.0005 gpu_peak_GB=0.1078 123s *
+ep 51 loss/train=0.6273 loss/val=0.6599 dice/val=0.7504 lr=0.0005 gpu_peak_GB=0.1078 123s *
+ep 52 loss/train=0.6192 loss/val=0.6608 dice/val=0.7526 lr=0.0005 gpu_peak_GB=0.1078 127s *
+ep 53 loss/train=0.6211 loss/val=0.6605 dice/val=0.7391 lr=0.0005 gpu_peak_GB=0.1078 117s
+ep 54 loss/train=0.6364 loss/val=0.6602 dice/val=0.7552 lr=0.0004 gpu_peak_GB=0.1078 116s *
+ep 55 loss/train=0.6296 loss/val=0.6569 dice/val=0.7470 lr=0.0004 gpu_peak_GB=0.1078 116s
+ep 56 loss/train=0.6203 loss/val=0.6596 dice/val=0.7540 lr=0.0004 gpu_peak_GB=0.1078 125s
+ep 57 loss/train=0.6330 loss/val=0.6577 dice/val=0.7490 lr=0.0004 gpu_peak_GB=0.1078 120s
+ep 58 loss/train=0.6144 loss/val=0.6580 dice/val=0.7506 lr=0.0004 gpu_peak_GB=0.1078 120s
+ep 59 loss/train=0.6205 loss/val=0.6568 dice/val=0.7412 lr=0.0004 gpu_peak_GB=0.1078 118s
+ep 60 loss/train=0.6307 loss/val=0.6564 dice/val=0.7519 lr=0.0003 gpu_peak_GB=0.1078 120s
+ep 61 loss/train=0.6159 loss/val=0.6614 dice/val=0.7514 lr=0.0003 gpu_peak_GB=0.1078 120s
+ep 62 loss/train=0.6373 loss/val=0.6603 dice/val=0.7425 lr=0.0003 gpu_peak_GB=0.1078 121s
+ep 63 loss/train=0.6193 loss/val=0.6624 dice/val=0.7489 lr=0.0003 gpu_peak_GB=0.1078 122s
+ep 64 loss/train=0.6251 loss/val=0.6625 dice/val=0.7458 lr=0.0003 gpu_peak_GB=0.1078 122s
+ep 65 loss/train=0.6152 loss/val=0.6586 dice/val=0.7543 lr=0.0003 gpu_peak_GB=0.1078 119s
+ep 66 loss/train=0.6144 loss/val=0.6593 dice/val=0.7471 lr=0.0003 gpu_peak_GB=0.1078 118s
+ep 67 loss/train=0.6086 loss/val=0.6580 dice/val=0.7541 lr=0.0002 gpu_peak_GB=0.1078 120s
+ep 68 loss/train=0.6038 loss/val=0.6577 dice/val=0.7520 lr=0.0002 gpu_peak_GB=0.1078 118s
+ep 69 loss/train=0.6044 loss/val=0.6571 dice/val=0.7540 lr=0.0002 gpu_peak_GB=0.1078 119s
+early stop

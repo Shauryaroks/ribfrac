@@ -1,0 +1,5 @@
+# E2: ViT-Tiny baseline (same recipe as E1; only the backbone changes)
+base: stage2_base.yaml
+model: vit_tiny_patch16_224.augreg_in21k_ft_in1k
+out_dir: experiments/E2_vit_tiny
+batch_size: 64

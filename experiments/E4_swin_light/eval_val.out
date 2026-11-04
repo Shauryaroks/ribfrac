@@ -1,0 +1,91 @@
+{
+ "split": "val",
+ "froc_avg_recall": 0.5950177932866542,
+ "recall_at_fp": {
+  "0.5": 0.5302491087088881,
+  "1": 0.5551601423645851,
+  "2": 0.5907473309932118,
+  "4": 0.644128113891668,
+  "8": 0.654804270474918
+ },
+ "max_recall": 0.7259786476965844,
+ "official_macro_F1": 0.19634272579157894,
+ "official_target_aware_F1": 0.4689292947937467,
+ "official_prediction_aware_F1": 0.4730482222508275,
+ "type_classification_on_hits": {
+  "n": 109,
+  "accuracy": 0.45871559633027525,
+  "report": {
+   "displaced": {
+    "precision": 0.4666666666666667,
+    "recall": 0.5,
+    "f1-score": 0.4827586206896552,
+    "support": 42.0
+   },
+   "nondisplaced": {
+    "precision": 0.5128205128205128,
+    "recall": 0.5,
+    "f1-score": 0.5063291139240507,
+    "support": 40.0
+   },
+   "buckle": {
+    "precision": 0.875,
+    "recall": 0.5833333333333334,
+    "f1-score": 0.7,
+    "support": 12.0
+   },
+   "segmental": {
+    "precision": 0.11764705882352941,
+    "recall": 0.13333333333333333,
+    "f1-score": 0.125,
+    "support": 15.0
+   },
+   "accuracy": 0.45871559633027525,
+   "macro avg": {
+    "precision": 0.49303355957767725,
+    "recall": 0.4291666666666667,
+    "f1-score": 0.45352193365342647,
+    "support": 109.0
+   },
+   "weighted avg": {
+    "precision": 0.48052776509333445,
+    "recall": 0.45871559633027525,
+    "f1-score": 0.4660919873938307,
+    "support": 109.0
+   }
+  },
+  "confusion_matrix(rows=true)": [
+   [
+    21,
+    11,
+    1,
+    9
+   ],
+   [
+    14,
+    20,
+    0,
+    6
+   ],
+   [
+    3,
+    2,
+    7,
+    0
+   ],
+   [
+    7,
+    6,
+    0,
+    2
+   ]
+  ],
+  "auroc_macro_ovr": 0.6886002197537122
+ }
+}
+              Buckle  Displaced  Nondisplaced  Segmental     FP  Ignore
+Buckle           9.0        0.0           1.0        0.0  171.0    33.0
+Displaced        2.0       23.0          15.0        7.0   50.0    26.0
+Nondisplaced     2.0       13.0          21.0        7.0   62.0    29.0
+Segmental        0.0        9.0           6.0        2.0   11.0     8.0
+FN               0.0        1.0           2.0        0.0    0.0    42.0

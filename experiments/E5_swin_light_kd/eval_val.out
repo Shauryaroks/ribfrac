@@ -1,0 +1,91 @@
+{
+ "split": "val",
+ "froc_avg_recall": 0.6057447888735065,
+ "recall_at_fp": {
+  "0.5": 0.5489323837438103,
+  "1": 0.5667259784962909,
+  "2": 0.6049822064197515,
+  "4": 0.6405693950305847,
+  "8": 0.6675139806770948
+ },
+ "max_recall": 0.7259786476965844,
+ "official_macro_F1": 0.2443044005877026,
+ "official_target_aware_F1": 0.484140108358326,
+ "official_prediction_aware_F1": 0.48925079333624677,
+ "type_classification_on_hits": {
+  "n": 109,
+  "accuracy": 0.5504587155963303,
+  "report": {
+   "displaced": {
+    "precision": 0.696969696969697,
+    "recall": 0.5476190476190477,
+    "f1-score": 0.6133333333333333,
+    "support": 42.0
+   },
+   "nondisplaced": {
+    "precision": 0.5555555555555556,
+    "recall": 0.75,
+    "f1-score": 0.6382978723404256,
+    "support": 40.0
+   },
+   "buckle": {
+    "precision": 0.6666666666666666,
+    "recall": 0.5,
+    "f1-score": 0.5714285714285714,
+    "support": 12.0
+   },
+   "segmental": {
+    "precision": 0.07692307692307693,
+    "recall": 0.06666666666666667,
+    "f1-score": 0.07142857142857142,
+    "support": 15.0
+   },
+   "accuracy": 0.5504587155963303,
+   "macro avg": {
+    "precision": 0.499028749028749,
+    "recall": 0.4660714285714286,
+    "f1-score": 0.4736220871327254,
+    "support": 109.0
+   },
+   "weighted avg": {
+    "precision": 0.556410969255006,
+    "recall": 0.5504587155963303,
+    "f1-score": 0.5433072139650316,
+    "support": 109.0
+   }
+  },
+  "confusion_matrix(rows=true)": [
+   [
+    23,
+    11,
+    2,
+    6
+   ],
+   [
+    3,
+    30,
+    1,
+    6
+   ],
+   [
+    2,
+    4,
+    6,
+    0
+   ],
+   [
+    5,
+    9,
+    0,
+    1
+   ]
+  ],
+  "auroc_macro_ovr": 0.7075543132831548
+ }
+}
+              Buckle  Displaced  Nondisplaced  Segmental     FP  Ignore
+Buckle           8.0        2.0           1.0        0.0  149.0    28.0
+Displaced        2.0       24.0           3.0        5.0   41.0    31.0
+Nondisplaced     4.0       12.0          31.0       10.0   46.0    38.0
+Segmental        0.0        6.0           6.0        1.0    4.0     3.0
+FN               0.0        1.0           2.0        0.0    0.0    42.0

@@ -1,0 +1,47 @@
+1/30 RibFrac27: 206 candidates, 19.4s
+2/30 RibFrac40: 166 candidates, 13.2s
+3/30 RibFrac58: 172 candidates, 17.0s
+4/30 RibFrac88: 122 candidates, 12.2s
+5/30 RibFrac99: 100 candidates, 11.6s
+6/30 RibFrac115: 90 candidates, 7.9s
+7/30 RibFrac121: 161 candidates, 13.2s
+8/30 RibFrac140: 113 candidates, 13.5s
+9/30 RibFrac142: 203 candidates, 17.9s
+10/30 RibFrac144: 197 candidates, 17.3s
+11/30 RibFrac165: 109 candidates, 14.8s
+12/30 RibFrac193: 100 candidates, 10.5s
+13/30 RibFrac194: 134 candidates, 13.2s
+14/30 RibFrac207: 94 candidates, 8.2s
+15/30 RibFrac208: 123 candidates, 10.8s
+16/30 RibFrac212: 119 candidates, 16.2s
+17/30 RibFrac222: 113 candidates, 7.0s
+18/30 RibFrac223: 88 candidates, 9.0s
+19/30 RibFrac225: 135 candidates, 12.3s
+20/30 RibFrac239: 89 candidates, 12.1s
+21/30 RibFrac240: 153 candidates, 17.1s
+22/30 RibFrac241: 129 candidates, 13.3s
+23/30 RibFrac249: 148 candidates, 11.1s
+24/30 RibFrac257: 170 candidates, 17.0s
+25/30 RibFrac270: 128 candidates, 7.5s
+26/30 RibFrac271: 66 candidates, 7.3s
+27/30 RibFrac279: 124 candidates, 14.3s
+28/30 RibFrac283: 138 candidates, 16.1s
+29/30 RibFrac294: 133 candidates, 11.0s
+30/30 RibFrac297: 110 candidates, 11.6s
+{
+ "split": "val",
+ "n_scans": 30,
+ "ckpt": "best.pt",
+ "recall_at_fp": {
+  "0.5": 0.0,
+  "1": 0.0,
+  "2": 0.0,
+  "4": 0.0,
+  "8": 0.0
+ },
+ "average_recall": 0.0,
+ "max_recall": 0.7259786476965844,
+ "fp_per_scan_at_max_recall": 124.29999995889999,
+ "sec_per_scan_mean": 12.785959879866763,
+ "device": "cuda"
+}

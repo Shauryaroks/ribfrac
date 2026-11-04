@@ -1,0 +1,91 @@
+{
+ "split": "val",
+ "froc_avg_recall": 0.6153420321946564,
+ "recall_at_fp": {
+  "0.5": 0.5393436130564621,
+  "1": 0.5943060496585656,
+  "2": 0.6263345195862514,
+  "4": 0.6512455516138347,
+  "8": 0.665480427058168
+ },
+ "max_recall": 0.7259786476965844,
+ "official_macro_F1": 0.2979171421493045,
+ "official_target_aware_F1": 0.49156784740678966,
+ "official_prediction_aware_F1": 0.4968495974951192,
+ "type_classification_on_hits": {
+  "n": 109,
+  "accuracy": 0.5779816513761468,
+  "report": {
+   "displaced": {
+    "precision": 0.6511627906976745,
+    "recall": 0.6666666666666666,
+    "f1-score": 0.6588235294117647,
+    "support": 42.0
+   },
+   "nondisplaced": {
+    "precision": 0.5510204081632653,
+    "recall": 0.675,
+    "f1-score": 0.6067415730337079,
+    "support": 40.0
+   },
+   "buckle": {
+    "precision": 0.7,
+    "recall": 0.5833333333333334,
+    "f1-score": 0.6363636363636364,
+    "support": 12.0
+   },
+   "segmental": {
+    "precision": 0.14285714285714285,
+    "recall": 0.06666666666666667,
+    "f1-score": 0.09090909090909091,
+    "support": 15.0
+   },
+   "accuracy": 0.5779816513761468,
+   "macro avg": {
+    "precision": 0.5112600854295206,
+    "recall": 0.49791666666666673,
+    "f1-score": 0.4982094574295499,
+    "support": 109.0
+   },
+   "weighted avg": {
+    "precision": 0.5498395475109181,
+    "recall": 0.5779816513761468,
+    "f1-score": 0.5590848729967196,
+    "support": 109.0
+   }
+  },
+  "confusion_matrix(rows=true)": [
+   [
+    28,
+    11,
+    1,
+    2
+   ],
+   [
+    7,
+    27,
+    2,
+    4
+   ],
+   [
+    2,
+    3,
+    7,
+    0
+   ],
+   [
+    6,
+    8,
+    0,
+    1
+   ]
+  ],
+  "auroc_macro_ovr": 0.6878964250930731
+ }
+}
+              Buckle  Displaced  Nondisplaced  Segmental    FP  Ignore
+Buckle           7.0        1.0           2.0        0.0  71.0    26.0
+Displaced        3.0       30.0           7.0        6.0  29.0    38.0
+Nondisplaced     3.0       10.0          27.0        8.0  25.0    28.0
+Segmental        0.0        2.0           4.0        1.0   7.0     1.0
+FN               0.0        1.0           2.0        0.0   0.0    42.0
