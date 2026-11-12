@@ -1,0 +1,10 @@
+{
+  "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "torch": "2.15.0+cu132",
+  "cpu_threads": 4,
+  "precision_gpu": "fp16 autocast",
+  "precision_cpu": "fp32",
+  "input": "3x224x224",
+  "warmup": 20,
+  "iters_b1": 100
+}
